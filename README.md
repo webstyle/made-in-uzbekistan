@@ -42,6 +42,7 @@
 * [@anvarulugov/aus-news-grabber)](https://github.com/anvarulugov/aus-news-grabber)
 * [@samiyev/bitbucket-telegram-bot](https://github.com/samiyev/bitbucket-telegram-bot)
 * [@diyorbek/syllabize-uz](https://github.com/Diyorbek/syllabize-uz)
+* [@Abbos29/laylakqor](https://github.com/Abbos29/laylakqor) ![stars](https://img.shields.io/github/stars/Abbos29/laylakqor.svg)
 
 
 # Contributing
