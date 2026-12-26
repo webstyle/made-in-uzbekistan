@@ -42,7 +42,7 @@
 * [@anvarulugov/aus-news-grabber)](https://github.com/anvarulugov/aus-news-grabber)
 * [@samiyev/bitbucket-telegram-bot](https://github.com/samiyev/bitbucket-telegram-bot)
 * [@diyorbek/syllabize-uz](https://github.com/Diyorbek/syllabize-uz)
-
+* [@girihlab/uzbek-kit](https://github.com/girihlab/uzbek-kit)
 
 # Contributing
 Contributions welcome! Fork, commit and send me your pull request.  
